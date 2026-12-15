@@ -4,16 +4,17 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "webpack-dev-server",
-    "build":"webpack"
+    "dev": "webpack serve",
+    "build": "webpack"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "dependencies": {
-    "html-webpack-plugin": "^4.3.2",
-    "webpack": "^4.44.1",
-    "webpack-cli": "^3.3.12",
-    "webpack-dev-server": "^3.11.0"
+  "packageManager": "pnpm@12.25.1",
+  "devDependencies": {
+    "webpack": "^5.106.0",
+    "webpack-cli": "^7.0.0",
+    "html-webpack-plugin": "^5.6.6",
+    "webpack-dev-server": "^5.2.3"
   }
 }
